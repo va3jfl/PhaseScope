@@ -1,4 +1,9 @@
 # PhaseScope — sound-card differential phase interferometer
+<p align="center">
+  <a href="#install"><img src="https://img.shields.io/badge/python-3.8%2B-blue" alt="Python 3.8+"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/platform-Windows%20·%20Linux%20·%20macOS-lightgrey" alt="Platform"></a>
+</p>
 
 PhaseScope turns a stereo sound card into a sensitive differential phase
 instrument with a real-time anomaly detector, NTP-disciplined event
